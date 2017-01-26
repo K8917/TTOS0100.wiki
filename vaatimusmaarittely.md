@@ -110,15 +110,15 @@ Kotona käytössä tietoteknisiä välineitä, joissa käytetään suoratoistopa
 
 # Profiili 3
 
-![](https://i.imgur.com/9B5bEG3.png)
+![](https://i.imgur.com/3gVcgyZ.png)
 
-  * Matti
-  * Matti on 30 vuotias insinööri. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt Siwan kassalla. Matti harrastaa maalausta ja liikuntaa.
-Hän asuu Jokelassa kerrostalossa yksin koiran kanssa. Hän käy lomillaan reissulla eri paikkakunnilla.
-Matilla on pystykorva nimeltä Motti.
+  * Jonne
+  * Jonne on 35 vuotias yrittäjä. 
+  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän työllistää itsensä. Matti harrastaa matematiikkaa ja ohjelmointia.
+Hän asuu Helsingissä kerrostalossa yksin. Hän käy työnsä puolesta ympäri Suomea.
+Jonnella on kaksi kultakalaa nimeltä Kalle ja Kemppu.
 
-  * Arvo: Ahkera, Vapaa
+  * Arvo: Päättäväinen
 
 
 ### Ryhmä/segmentti:
@@ -127,7 +127,30 @@ Mahdollinen asiakas
 
 ### Välineet ja vehkeet:
 
-Kotona käytössä monipuoliset tietotekniset välineet ja viihde-elektroniikkaa, joissa käytetään suoratoistopalveluita.
+Kotona käytössä monipuoliset tietotekniset välineet.
+
+# Profiili 4
+
+![](https://i.imgur.com/KVUFi73.png)
+
+  * Joonas
+  * Joonas on 25 vuotias tradenomi. 
+  * Hän valmistui muutama vuosi sitten HAMKista. Hän on nyt työtön työnhakija. Joonas harrastaa kiipeilyä ja muuta liikuntaa.
+Hän asuu Joutsassa rivitalossa kahden kissan kanssa. Hän käy vapaa-ajallaan konserteissa ja muissa tapahtumissa.
+Joonaksen kissat ovat nimeltään Katti ja Kati.
+
+  * Arvo: Eloisa
+
+
+### Ryhmä/segmentti:
+
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+
+Kotona käytössä tietokone ja jonkin verran viihde-elektroniikkaa, josta katsotaan uutisia.
+
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
