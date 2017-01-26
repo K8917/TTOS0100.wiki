@@ -66,7 +66,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-# Profiili 1
+# Asiakas 
 
 ![](https://i.imgur.com/9B5bEG3.png)
 
@@ -87,14 +87,14 @@ Mahdollinen asiakas
 
 Kotona käytössä monipuoliset tietotekniset välineet ja viihde-elektroniikkaa, joissa käytetään suoratoistopalveluita.
 
-# Profiili 2
+# Rahoittaja 
 
 ![](https://i.imgur.com/l76FhDd.png)
 
   * Jaakko
-  * Jaakko on 20 vuotias opiskelija. 
-  * Hän opiskelee tradenomiksi JAMKssa. Viikonloput hän työskentelee Citymarketin kassalla. Jaakko harrastaa trumpettia ja kontrabassoa.
-Hän asuu Lahdessa omakotitalossa vaimon ja 2 lapsen kanssa. Hän käy vapaajalla konserteissa eri paikkakunnilla.
+  * Jaakko on 20 vuotias tradenomi. 
+  * Hän opiskeli tradenomiksi JAMKssa. Hän työskentelee pankissa. Jaakko harrastaa trumpettia ja kontrabassoa.
+Hän asuu Lahdessa omakotitalossa vaimon ja 2 lapsen kanssa. Hän käy vapaajalla konserteissa.
 Jaakolla on salainen kotiprojekti nimeltä Salainen.
 
   * Arvo: Rohkea
@@ -102,13 +102,9 @@ Jaakolla on salainen kotiprojekti nimeltä Salainen.
 
 ### Ryhmä/segmentti:
 
-Todennäköinen asiakas
+Todennäköinen rahoittaja
 
-### Välineet ja vehkeet:
-
-Kotona käytössä tietoteknisiä välineitä, joissa käytetään suoratoistopalveluita.
-
-# Profiili 3
+# Johtaja
 
 ![](https://i.imgur.com/3gVcgyZ.png)
 
@@ -125,11 +121,7 @@ Jonnella on kaksi kultakalaa nimeltä Kalle ja Kemppu.
 
 Mahdollinen asiakas
 
-### Välineet ja vehkeet:
-
-Kotona käytössä monipuoliset tietotekniset välineet.
-
-# Profiili 4
+# Työntekijä
 
 ![](https://i.imgur.com/KVUFi73.png)
 
@@ -144,19 +136,15 @@ Joonaksen kissat ovat nimeltään Katti ja Kati.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Työntekijä
 
-### Välineet ja vehkeet:
-
-Kotona käytössä tietokone ja jonkin verran viihde-elektroniikkaa, josta katsotaan uutisia.
-
-# Profiili 5
+# Ylläpito
 
 ![](https://i.imgur.com/5uiA1NU.png)
 
   * Kalle
   * Kalle on 28 vuotias insinööri. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt JAMKissa labrainsinöörinä. Kalle harrastaa pelaamista ja lukemista.
+  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt töissä ylläpitäjänä. Kalle harrastaa pelaamista ja lukemista.
 Kalle on yksinhuoltaja ja hän asuu Jyväskylässä kerrostalossa lapsensa kanssa. Hän vie lomilla lapsensa reissuille eri paikkakunnille.
 Kallella on lemmikki hamsteri nimeltä Hamsteri.
 
@@ -165,23 +153,13 @@ Kallella on lemmikki hamsteri nimeltä Hamsteri.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
-
-### Välineet ja vehkeet:
-
-Kotona käytössä monipuoliset tietotekniset välineet ja viihde-elektroniikkaa, joista katsotaan kaikenlaista.
+Palvelun ylläpitäjä.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Selitys
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://i.imgur.com/BRBe08L.png)
 
 ## Asiakaspolku (Customer Journey)
 
