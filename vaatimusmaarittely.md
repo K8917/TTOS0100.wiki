@@ -150,7 +150,26 @@ Mahdollinen asiakas
 
 Kotona käytössä tietokone ja jonkin verran viihde-elektroniikkaa, josta katsotaan uutisia.
 
+# Profiili 5
 
+![](https://i.imgur.com/5uiA1NU.png)
+
+  * Kalle
+  * Kalle on 28 vuotias insinööri. 
+  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt JAMKissa labrainsinöörinä. Kalle harrastaa pelaamista ja lukemista.
+Kalle on yksinhuoltaja ja hän asuu Jyväskylässä kerrostalossa lapsensa kanssa. Hän vie lomilla lapsensa reissuille eri paikkakunnille.
+Kallella on lemmikki hamsteri nimeltä Hamsteri.
+
+  * Arvo: Ahkera, Uskollinen
+
+
+### Ryhmä/segmentti:
+
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+
+Kotona käytössä monipuoliset tietotekniset välineet ja viihde-elektroniikkaa, joista katsotaan kaikenlaista.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
