@@ -58,13 +58,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Sidosryhmiin kuuluu Asiakas, yrityksen johto, rahoittaja, työntekijät ja yllöpito.
 
 # Asiakas 
 
@@ -119,7 +113,7 @@ Jonnella on kaksi kultakalaa nimeltä Kalle ja Kemppu.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Johtaja
 
 # Työntekijä
 
@@ -157,7 +151,7 @@ Palvelun ylläpitäjä.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Selitys
+Sidosryhmäkuvassa on kaikki kuusi sidosryhmän osapuolta. Asiakas, rahoittaja, yrityksen johto, työntekijät ja ylläpito. 
 
 ![](https://i.imgur.com/BRBe08L.png)
 
