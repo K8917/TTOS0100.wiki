@@ -17,3 +17,7 @@ Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat ja kilpailijat.
  * Kilpailija
  * Kilpailijat pyrkivät valmistamaan paremman tuotteen, jotta heidän oma asiakaskunta kasvaisi. Heidän tavoite epäsuorasti vaikuttaa meidän tuotteen menestykseen.
  * Esim. Kilpailija Generic Oy. Yritys aikoo valmistaa tuotteen, joka kilpailee markkinoilla meidän kanssa.
+
+------------------------------------
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
+------------------------------------
