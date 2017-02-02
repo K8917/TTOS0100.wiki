@@ -1,14 +1,5 @@
 # Vaatimusmäärittely
 
-
-## Sisällysluettelo
-
-* [Asiakastarina](https://github.com/K8917/TTOS0100/wiki/Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](https://github.com/K8917/TTOS0100/wiki/Sidosryhmat-ja-profiilikuvaukset)
-* [Sidosryhmäkuva](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
@@ -19,36 +10,19 @@
 
 ## Johdatus
 
-
+Vaatimusmäärittely opinnäytetöiden arvostelu palvelulle.
 
 ### Palvelukuvaus
 
-
+Palvelu on tarkoitettu opiskelijoiden opinnäytetöiden tarkastamiseen. Opiskelija itse palauttaa työn, palvelu tarkistaa sen ja ohjaaja antaa palutetta opiskelijalle.
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
-## Yleiset käyttötapaukset (General Use Cases)
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
+Sami Kauhala
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
