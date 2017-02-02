@@ -91,3 +91,5 @@ Mahdollinen asiakas
 ### Välineet ja vehkeet:
 
 Kallelta löytyy kotoa kaksi tietokonetta ja muuta elektroniikkaa. Ne ovat pääosin viihdekäyttöön.
+
+![Takaisin vaatimusmäärittelyyn](https://github.com/K8917/TTOS0100/wiki/Vaatimusmaarittely)
