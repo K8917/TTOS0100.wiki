@@ -9,4 +9,4 @@
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 -----
-[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/)
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus)
