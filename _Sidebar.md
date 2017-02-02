@@ -9,4 +9,5 @@
 * [Sidosryhmäkuva](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/K8917/TTOS0100/wiki/Sidosryhmat-ja-profiilikuvaukset)
 * [Asiakaspolku](https://github.com/K8917/TTOS0100/wiki/Asiakaspolku)
+* [Tuotteen yleiset käyttötapaukset ja ]()
 * [Yleinen käyttötapaus](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus)
