@@ -48,30 +48,18 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sidosryhmiin kuuluu Asiakas, yrityksen johto, rahoittaja, työntekijät ja yllöpito.
-
-# Asiakas 
+# Asiakas 1
 
 ![](https://i.imgur.com/9B5bEG3.png)
+<img src="https://i.imgur.com/9B5bEG3.png" width="64">
 
   * Matti
   * Matti on 30 vuotias insinööri. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt Siwan kassalla. Matti harrastaa maalausta ja liikuntaa.
-Hän asuu Jokelassa kerrostalossa yksin koiran kanssa. Hän käy lomillaan reissulla eri paikkakunnilla.
-Matilla on pystykorva nimeltä Motti.
+  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt Siwan kassalla. Matti harrastaa maalausta ja liikuntaa. Hän asuu Jokelassa kerrostalossa yksin koiran kanssa. Hän käy lomillaan reissulla eri paikkakunnilla. Matilla on pystykorva nimeltä Motti.
 
-  * Arvo: Ahkera, Vapaa
-
+  * Arvo: Itsenäinen
 
 ### Ryhmä/segmentti:
 
@@ -81,79 +69,89 @@ Mahdollinen asiakas
 
 Kotona käytössä monipuoliset tietotekniset välineet ja viihde-elektroniikkaa, joissa käytetään suoratoistopalveluita.
 
-# Rahoittaja 
+# Asiakas 2 
 
 ![](https://i.imgur.com/l76FhDd.png)
+<img src="https://i.imgur.com/l76FhDd.png" width="64">
 
   * Jaakko
   * Jaakko on 20 vuotias tradenomi. 
-  * Hän opiskeli tradenomiksi JAMKssa. Hän työskentelee pankissa. Jaakko harrastaa trumpettia ja kontrabassoa.
-Hän asuu Lahdessa omakotitalossa vaimon ja 2 lapsen kanssa. Hän käy vapaajalla konserteissa.
-Jaakolla on salainen kotiprojekti nimeltä Salainen.
+  * Hän opiskeli tradenomiksi JAMKssa. Hän työskentelee pankissa. Jaakko harrastaa trumpettia ja soittaa sitä bändissä. Hän asuu Lahdessa omakotitalossa vaimon ja 2 lapsen kanssa. Hän käy vapaa-ajallaan konserteissa. Jaakolla on salainen kotiprojekti nimeltä Salainen.
 
   * Arvo: Rohkea
 
-
 ### Ryhmä/segmentti:
 
-Todennäköinen rahoittaja
+Mahdollinen asiakas
 
-# Johtaja
+### Välineet ja vehkeet:
+
+Jaakolta löytyy kotoa kannettava tietokone, jota hän käyttää päivittäisiin perusasioihin.
+
+# Asiakas 3
 
 ![](https://i.imgur.com/3gVcgyZ.png)
+<img src="https://i.imgur.com/3gVcgyZ.png" width="64">
 
   * Jonne
   * Jonne on 35 vuotias yrittäjä. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän työllistää itsensä. Matti harrastaa matematiikkaa ja ohjelmointia.
-Hän asuu Helsingissä kerrostalossa yksin. Hän käy työnsä puolesta ympäri Suomea.
-Jonnella on kaksi kultakalaa nimeltä Kalle ja Kemppu.
+  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän työllistää itsensä. Matti harrastaa matematiikkaa ja ohjelmointia. Hän asuu Helsingissä kerrostalossa yksin. Hän käy työnsä puolesta ympäri Suomea. Jonnella on kaksi kultakalaa nimeltä Kulta ja Kala.
 
   * Arvo: Päättäväinen
 
-
 ### Ryhmä/segmentti:
 
-Johtaja
+Mahdollinen asiakas
 
-# Työntekijä
+### Välineet ja vehkeet:
+
+Jonnella ei ole kotona elektronisia laitteita, mutta hänellä on työkannettava, jota hän käyttää työasioihin.
+
+# Asiakas 4
 
 ![](https://i.imgur.com/KVUFi73.png)
+<img src="https://i.imgur.com/KVUFi73.png" width="64">
 
   * Joonas
   * Joonas on 25 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten HAMKista. Hän on nyt työtön työnhakija. Joonas harrastaa kiipeilyä ja muuta liikuntaa.
-Hän asuu Joutsassa rivitalossa kahden kissan kanssa. Hän käy vapaa-ajallaan konserteissa ja muissa tapahtumissa.
-Joonaksen kissat ovat nimeltään Katti ja Kati.
+  * Hän valmistui muutama vuosi sitten HAMKista. Hän on nyt työtön työnhakija. Joonas on liikuntarajoitteinen ja hän harrastaa tietokoneita. Hän asuu Joutsassa rivitalossa kahden kissan kanssa. Hän käy vapaa-ajallaan konserteissa ja muissa tapahtumissa. Joonaksen kissat ovat nimeltään Katti ja Kati.
 
-  * Arvo: Eloisa
-
+  * Arvo: Ahkera
 
 ### Ryhmä/segmentti:
 
-Työntekijä
+Mahdollinen asiakas
 
-# Ylläpito
+### Välineet ja vehkeet:
+
+Kotoa löytyy tietokone, jota käytetään muunmuassa töiden tekemiseen. 
+
+# Asiakas 5
 
 ![](https://i.imgur.com/5uiA1NU.png)
+<img src="https://i.imgur.com/5uiA1NU.png" width="64">
 
   * Kalle
   * Kalle on 28 vuotias insinööri. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt töissä ylläpitäjänä. Kalle harrastaa pelaamista ja lukemista.
-Kalle on yksinhuoltaja ja hän asuu Jyväskylässä kerrostalossa lapsensa kanssa. Hän vie lomilla lapsensa reissuille eri paikkakunnille.
-Kallella on lemmikki hamsteri nimeltä Hamsteri.
+  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt töissä ylläpitäjänä. Kalle harrastaa pelaamista ja lukemista. Kalle on yksinhuoltaja ja hän asuu Jyväskylässä kerrostalossa lapsensa kanssa. Hän vie lomilla lapsensa reissuille eri paikkakunnille. Kallella on lemmikki hamsteri nimeltä Ham.
 
-  * Arvo: Ahkera, Uskollinen
-
+  * Arvo: Uskollinen
 
 ### Ryhmä/segmentti:
 
-Palvelun ylläpitäjä.
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+
+Kallelta löytyy kotoa kaksi tietokonetta ja muuta elektroniikkaa. Ne ovat pääosin viihdekäyttöön.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sidosryhmäkuvassa on kaikki kuusi sidosryhmän osapuolta. Asiakas, rahoittaja, yrityksen johto, työntekijät ja ylläpito. 
+Yeinen selitys ja kuva
 
-![](https://i.imgur.com/BRBe08L.png)
+## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
+Yksityiskohtaiset selitykset
 
 ## Asiakaspolku (Customer Journey)
 
