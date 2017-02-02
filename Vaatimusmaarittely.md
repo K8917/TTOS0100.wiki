@@ -4,8 +4,8 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/K8917/TTOS0100/wiki/Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/K8917/TTOS0100/wiki/Sidosryhmat-ja-profiilikuvaukset)
+* [Sidosryhmäkuva](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
