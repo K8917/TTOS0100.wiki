@@ -3,7 +3,7 @@ TTOS0100 Kurssin harjoitustyö
 # Opinnäytetyön arviontipalvelun vaatimusmäärittely
 
 
-![](https://i.imgur.com/lc4D3jZ.png)
+<img href="https://i.imgur.com/lc4D3jZ.png" width=256>
 
 
 ### Tiedot
