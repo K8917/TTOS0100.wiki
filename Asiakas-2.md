@@ -3,8 +3,8 @@
 <img src="https://i.imgur.com/l76FhDd.png" width="256">
 
   * Jaakko
-  * Jaakko on 20 vuotias tradenomi. 
-  * Hän opiskeli tradenomiksi JAMKssa. Hän työskentelee pankissa. Jaakko harrastaa trumpettia ja soittaa sitä bändissä. Hän asuu Lahdessa omakotitalossa vaimon ja 2 lapsen kanssa. Hän käy vapaa-ajallaan konserteissa. Jaakolla on salainen kotiprojekti nimeltä Salainen.
+  * Jaakko on 20 vuotias tradenomi, hän opiskelee viidettä vuotta JAMKissa. 
+  * Hän opiskeli tradenomiksi HAMKissa. Hän työskenteli pankissa. Jaakko harrastaa trumpettia ja soittaa sitä bändissä. Hän asuu Lahdessa omakotitalossa vaimon ja 2 lapsen kanssa. Hän käy vapaa-ajallaan konserteissa. Jaakolla on salainen kotiprojekti nimeltä Salainen.
 
   * Arvo: Rohkea
 
