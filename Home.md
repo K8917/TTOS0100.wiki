@@ -10,4 +10,4 @@ TTOS0100 Kurssin harjoitustyö
 
 * K8917
 * Versionumero X.Y.Z
-* [Vaatimusmäärittely](vaatimusmaarittely)
+* [Vaatimusmäärittely](https://github.com/K8917/TTOS0100/wiki/Vaatimusmaarittely)
