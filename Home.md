@@ -10,4 +10,4 @@ TTOS0100 Kurssin harjoitustyö
 
 * K8917
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Vaatimusmäärittely](vaatimusmaarittely)
