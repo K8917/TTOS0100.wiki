@@ -48,11 +48,23 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Yeinen selitys ja kuva
+![](https://i.imgur.com/PVuRIt2.png)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Yksityiskohtaiset selitykset
+Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat ja kilpailijat.
+
+ * Asiakas
+ * Asiakkaat tekevät tuotteen ylläpidosta ja valmistamisesta kannattavaa, koska palvelu on heistä riippuvainen. Pyrimme saamaan lisää asiakkaista, suunnittelemalla palvelu heidän parhaaksi.
+
+ * Ylläpito
+ * Ylläpito vastaa tuotteen valmistuksen jälkeisestä ylläpidosta. Muunmuassa siitä, että tuote toimii niin kuin on tarkoitettu ja ei anna vääriä tuloksia.
+
+ * Arvostelija
+ * Arvostelija vastaa tulosten arvostelemisesta. Yleensä suoraan tai epäsuorasti yhteydessä asiakkaisiin.
+
+ * Kilpailija
+ * Kilpailijat pyrkivät valmistamaan paremman tuotteen, jotta heidän oma asiakaskunta kasvaisi. Heidän tavoite epäsuorasti vaikuttaa meidän tuotteen menestykseen.
 
 ## Asiakaspolku (Customer Journey)
 
