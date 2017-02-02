@@ -52,8 +52,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 # Asiakas 1
 
-![](https://i.imgur.com/9B5bEG3.png)
-<img src="https://i.imgur.com/9B5bEG3.png" width="64">
+<img src="https://i.imgur.com/9B5bEG3.png" width="256">
 
   * Matti
   * Matti on 30 vuotias insinööri. 
@@ -71,8 +70,7 @@ Kotona käytössä monipuoliset tietotekniset välineet ja viihde-elektroniikkaa
 
 # Asiakas 2 
 
-![](https://i.imgur.com/l76FhDd.png)
-<img src="https://i.imgur.com/l76FhDd.png" width="64">
+<img src="https://i.imgur.com/l76FhDd.png" width="256">
 
   * Jaakko
   * Jaakko on 20 vuotias tradenomi. 
@@ -90,8 +88,7 @@ Jaakolta löytyy kotoa kannettava tietokone, jota hän käyttää päivittäisii
 
 # Asiakas 3
 
-![](https://i.imgur.com/3gVcgyZ.png)
-<img src="https://i.imgur.com/3gVcgyZ.png" width="64">
+<img src="https://i.imgur.com/3gVcgyZ.png" width="256">
 
   * Jonne
   * Jonne on 35 vuotias yrittäjä. 
@@ -109,8 +106,7 @@ Jonnella ei ole kotona elektronisia laitteita, mutta hänellä on työkannettava
 
 # Asiakas 4
 
-![](https://i.imgur.com/KVUFi73.png)
-<img src="https://i.imgur.com/KVUFi73.png" width="64">
+<img src="https://i.imgur.com/KVUFi73.png" width="256">
 
   * Joonas
   * Joonas on 25 vuotias tradenomi. 
@@ -128,8 +124,7 @@ Kotoa löytyy tietokone, jota käytetään muunmuassa töiden tekemiseen.
 
 # Asiakas 5
 
-![](https://i.imgur.com/5uiA1NU.png)
-<img src="https://i.imgur.com/5uiA1NU.png" width="64">
+<img src="https://i.imgur.com/5uiA1NU.png" width="256">
 
   * Kalle
   * Kalle on 28 vuotias insinööri. 
