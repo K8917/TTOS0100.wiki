@@ -1,5 +1,5 @@
 * [Home]()
-* [Asiakastarina]()
+* [Asiakastarina](https://github.com/K8917/TTOS0100/wiki/Asiakastarina)
   * [Asiakas 1]()
   * [Asiakas 2]()
   * [Asiakas 3]()
