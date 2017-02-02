@@ -1,4 +1,5 @@
 * [Home](https://github.com/K8917/TTOS0100/wiki)
+* [Vaatimusmäärittely](https://github.com/K8917/TTOS0100/wiki/Vaatimusmaarittely)
 * [Asiakastarina](https://github.com/K8917/TTOS0100/wiki/Asiakastarina)
   * [Asiakas 1](https://github.com/K8917/TTOS0100/wiki/Asiakas-1)
   * [Asiakas 2](https://github.com/K8917/TTOS0100/wiki/Asiakas-2)
