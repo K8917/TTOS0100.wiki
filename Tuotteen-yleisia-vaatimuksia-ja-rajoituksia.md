@@ -2,11 +2,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| YleiVaat001 | Toimivuuden takaus | Ylläpito | Ylläpitäjä | 
+| YleiVaat002 | Tietoturva | Uhka | Valmistaja | 
+| YleiVaat003 | Tulosten palautus | Arvostelu | Ohjaaja | 
+| YleiVaat004 | Arvosteltava työ | Arvostelu | Asiakas | 
+
 
 -----
 [Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus)
