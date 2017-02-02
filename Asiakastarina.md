@@ -1,7 +1,5 @@
 ## Asiakastarina
 
-
-
 # Asiakas 1
 
 <img src="https://i.imgur.com/9B5bEG3.png" width="256">
@@ -91,3 +89,5 @@ Mahdollinen asiakas
 ### Välineet ja vehkeet:
 
 Kallelta löytyy kotoa kaksi tietokonetta ja muuta elektroniikkaa. Ne ovat pääosin viihdekäyttöön.
+
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Sidosryhma-ja-profiilikuvaukset)
