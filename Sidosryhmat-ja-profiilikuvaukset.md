@@ -1,7 +1,3 @@
-## Sidosryhmäkuva (Stakeholder map)
-
-![](https://i.imgur.com/PVuRIt2.png)
-
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat ja kilpailijat.
