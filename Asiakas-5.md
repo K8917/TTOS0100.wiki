@@ -3,8 +3,8 @@
 <img src="https://i.imgur.com/5uiA1NU.png" width="256">
 
   * Kalle
-  * Kalle on 28 vuotias insinööri. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Hän on nyt töissä ylläpitäjänä. Kalle harrastaa pelaamista ja lukemista. Kalle on yksinhuoltaja ja hän asuu Jyväskylässä kerrostalossa lapsensa kanssa. Hän vie lomilla lapsensa reissuille eri paikkakunnille. Kallella on lemmikki hamsteri nimeltä Ham.
+  * Kalle on 28 vuotias insinööri, hän opiskelee ylempää AMK tutkintoa. 
+  * Hän valmistui muutama vuosi sitten JAMKista. Hän oli nyt töissä ylläpitäjänä. Kalle harrastaa pelaamista ja lukemista. Kalle on yksinhuoltaja ja hän asuu Jyväskylässä kerrostalossa lapsensa kanssa. Hän vie lomilla lapsensa reissuille eri paikkakunnille. Kallella on lemmikki hamsteri nimeltä Ham.
 
   * Arvo: Uskollinen
 
