@@ -1,12 +1,12 @@
 TTOS0100 Kurssin harjoitustyö
 
-# Opinnäytetyön arviontipalvelun vaatimusmäärittely
+### Opinnäytetyön arviontipalvelun vaatimusmäärittely
 
 
 <img src="https://i.imgur.com/8bKo7wA.png" width="256">
 
 
-### Tiedot
+#### Tiedot
 
 * K8917
 * Versionumero X.Y.Z
