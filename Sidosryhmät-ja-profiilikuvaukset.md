@@ -1,0 +1,23 @@
+## Sidosryhmäkuva (Stakeholder map)
+
+![](https://i.imgur.com/PVuRIt2.png)
+
+## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
+Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat ja kilpailijat.
+
+ * Asiakas
+ * Asiakkaat tekevät tuotteen ylläpidosta ja valmistamisesta kannattavaa, koska palvelu on heistä riippuvainen. Pyrimme saamaan lisää asiakkaista, suunnittelemalla palvelu heidän parhaaksi.
+ * Esim. [Asiakastarinoista](https://github.com/K8917/TTOS0100/wiki/Asiakastarina) löytyy malleja asiakkaista.
+
+ * Ylläpito
+ * Ylläpito vastaa tuotteen valmistuksen jälkeisestä ylläpidosta. Muunmuassa siitä, että tuote toimii niin kuin on tarkoitettu ja ei anna vääriä tuloksia.
+ * Esim. Ylläpitäjä Mikko, valmistui JAMKista viisi vuotta sitten. Mikko on työskennellyt puhelinoperaattorilla kolme vuotta. Hän halusi vaativampaa työtä, joten nyt hän ylläpitää tuotettamme.
+
+ * Arvostelija
+ * Arvostelija vastaa tulosten arvostelemisesta. Yleensä suoraan tai epäsuorasti yhteydessä asiakkaisiin.
+ * Esim. Arvostelija Joni, valmistui JYUsta vuosi sitten ja nyt työskentelee meille, arvostelijana. Jonin tehtävä on kommunikoida tuotteen ja asiakkaiden välillä.
+
+ * Kilpailija
+ * Kilpailijat pyrkivät valmistamaan paremman tuotteen, jotta heidän oma asiakaskunta kasvaisi. Heidän tavoite epäsuorasti vaikuttaa meidän tuotteen menestykseen.
+ * Esim. Kilpailija Generic Oy. Yritys aikoo valmistaa tuotteen, joka kilpailee markkinoilla meidän kanssa.
