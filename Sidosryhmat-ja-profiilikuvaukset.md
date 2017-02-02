@@ -19,4 +19,4 @@ Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat ja kilpailijat.
  * Esim. Kilpailija Generic Oy. Yritys aikoo valmistaa tuotteen, joka kilpailee markkinoilla meidän kanssa.
 
 ------
-[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Asiakaspolku)
