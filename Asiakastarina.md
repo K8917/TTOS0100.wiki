@@ -90,4 +90,4 @@ Mahdollinen asiakas
 
 Kallelta löytyy kotoa kaksi tietokonetta ja muuta elektroniikkaa. Ne ovat pääosin viihdekäyttöön.
 
-[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Sidosryhma-ja-profiilikuvaukset)
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Sidosryhmat-ja-profiilikuvaukset)
