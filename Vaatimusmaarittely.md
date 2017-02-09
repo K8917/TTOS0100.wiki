@@ -1,6 +1,5 @@
 # Vaatimusmäärittely
 
-* [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
