@@ -1,24 +1,19 @@
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Tuotteen yleisiä vaatimuksia (General Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 |  | Ylläpito | Ylläpitäjä | 
-| GENREQ002 |  | Uhka | Valmistaja | 
-| GENREQ003 |  | Arvostelu | Ohjaaja | 
-| GENREQ004 |  | Arvostelu | Asiakas | 
-| GENREQ005 |  | Arvostelu | Asiakas | 
-| GENREQ006 |  | Arvostelu | Asiakas | 
-| GENREQ007 |  | Arvostelu | Asiakas | 
-| GENREQ008 |  | Arvostelu | Asiakas | 
-| GENREQ009 |  | Arvostelu | Asiakas | 
-| GENREQ010 |  | Arvostelu | Asiakas | 
+| GENREQ001 | Rekisteröinti | Palvelun käyttäminen | Kehittäjä | 
+| GENREQ002 | Kirjautuminen | Palvelun käyttäminen | Kehittäjä | 
+| GENREQ003 | Työn palautus | Palvelun käyttäminen | Kehittäjä | 
+| GENREQ004 | Työn arvostelu | Palvelun toiminta | Palvelu | 
+| GENREQ005 | Palautteen antaminen | Arvostelu | Ohjaaja ja Arvostelija | 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Ohjeistuksen antaminen | Arvostelu | Ohjaaja ja Arvostelija | 
+| REQ002 | Palvelimen ylläpito | Ylläpit | Ylläpitäjä | 
+| REQ003 | Tietokanntojen ylläpito | Ylläpito | Ylläpitäjä | 
+| REQ004 | Sivuston ylläpito | Ylläpito | Ylläpitäjä | 
+| REQ005 | Muut tekniset ongelmat | Asiakaspalvelu | Ylläpito ja Ohjaaja | 
