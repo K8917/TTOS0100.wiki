@@ -1,10 +1,14 @@
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat, kilpailijat ja ohjaajat.
+Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat, kilpailijat, ohjaajat ja kehittäjä.
 
  * Asiakas
  * Asiakkaat tekevät tuotteen ylläpidosta ja valmistamisesta kannattavaa, koska palvelu on heistä riippuvainen. Pyrimme saamaan lisää asiakkaista, suunnittelemalla palvelu heidän parhaaksi.
  * Esim. [Asiakastarinoista](https://github.com/K8917/TTOS0100/wiki/Asiakastarina) löytyy malleja asiakkaista.
+
+ * Kehittäjä
+ * Kehittäjä on tehnyt tuotteen, kehittäjän homma on pitää huoli, että tuotteessa on kaikki tarvittavat ominaisuudet ja, että tuote vastaa asiakkaan vaatimuksia.
+ * Esim. Matti on työskennellyt projekti päällikkönä useita vuosia. Nyt hän halusi tehdä opiskelijoille tarkoitetun lopputyön tarkastus palvelun.
 
  * Ohjaaja
  * Ohjaajat antavat palautetta työstä ja neuvoja työn korjaamiseen
