@@ -2,10 +2,16 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| YleiVaat001 | Toimivuuden takaus | Ylläpito | Ylläpitäjä | 
-| YleiVaat002 | Tietoturva | Uhka | Valmistaja | 
-| YleiVaat003 | Tulosten palautus | Arvostelu | Ohjaaja | 
-| YleiVaat004 | Arvosteltava työ | Arvostelu | Asiakas | 
+| GENREQ001 |  | Ylläpito | Ylläpitäjä | 
+| GENREQ002 |  | Uhka | Valmistaja | 
+| GENREQ003 |  | Arvostelu | Ohjaaja | 
+| GENREQ004 |  | Arvostelu | Asiakas | 
+| GENREQ005 |  | Arvostelu | Asiakas | 
+| GENREQ006 |  | Arvostelu | Asiakas | 
+| GENREQ007 |  | Arvostelu | Asiakas | 
+| GENREQ008 |  | Arvostelu | Asiakas | 
+| GENREQ009 |  | Arvostelu | Asiakas | 
+| GENREQ010 |  | Arvostelu | Asiakas | 
 
 
 -----
