@@ -12,4 +12,6 @@
 * [Tuotteen vaatimuksia ja rajoituksia ](Yleiset-vaatimukset)
   * [Yleiset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Yleiset-vaatimukset)
   * [Ei-toiminnalliset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Ei-toiminnalliset-vaatimukset)
-* [Yleinen käyttötapaus](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus)
+* [Yleinen käyttötapauskuva](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapauskuva)
+  * [Yleinen käyttötapaus1](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus1)
+  * [Yleinen käyttötapaus2](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus2)
