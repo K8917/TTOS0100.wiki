@@ -9,7 +9,7 @@
 * [Sidosryhmäkuva](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/K8917/TTOS0100/wiki/Sidosryhmat-ja-profiilikuvaukset)
 * [Asiakaspolku](https://github.com/K8917/TTOS0100/wiki/Asiakaspolku)
-* [Tuotteen vaatimuksia ja rajoituksia ]()
+* [Tuotteen vaatimuksia ja rajoituksia ](Yleiset-vaatimukset)
   * [Yleiset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Yleiset-vaatimukset)
   * [Toiminnalliset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Toiminnalliset-vaatimukset)
   * [Ei-toiminnalliset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Ei-toiminnalliset-vaatimukset)
