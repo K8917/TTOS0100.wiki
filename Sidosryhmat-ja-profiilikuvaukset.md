@@ -1,14 +1,18 @@
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat ja kilpailijat.
+Sidosryhmiä ovat asiakkaat, ylläpitäjät, arvostelijat, kilpailijat ja ohjaajat.
 
  * Asiakas
  * Asiakkaat tekevät tuotteen ylläpidosta ja valmistamisesta kannattavaa, koska palvelu on heistä riippuvainen. Pyrimme saamaan lisää asiakkaista, suunnittelemalla palvelu heidän parhaaksi.
  * Esim. [Asiakastarinoista](https://github.com/K8917/TTOS0100/wiki/Asiakastarina) löytyy malleja asiakkaista.
 
+ * Ohjaaja
+ * Ohjaajat antavat palautetta työstä ja neuvoja työn korjaamiseen
+ * Esim. Ohjaaja B saa työn arvosteltavaksi. Hän huomaa työssä puutteita ja antaa palautetta niiden korjaamiseksi.
+
  * Ylläpito
  * Ylläpito vastaa tuotteen valmistuksen jälkeisestä ylläpidosta. Muunmuassa siitä, että tuote toimii niin kuin on tarkoitettu ja ei anna vääriä tuloksia.
- * Esim. Ylläpitäjä Mikko, valmistui JAMKista viisi vuotta sitten. Mikko on työskennellyt puhelinoperaattorilla kolme vuotta. Hän halusi vaativampaa työtä, joten nyt hän ylläpitää tuotettamme.
+ * Esim. Ylläpitäjä Mikko, valmistui JAMKista viisi vuotta sitten. Mikko on työskennellyt puhelinoperaattorilla kolme vuotta. Hän halusi vaativampaa työtä, joten nyt hän on ylläpitäjänä.
 
  * Arvostelija
  * Arvostelija vastaa tulosten arvostelemisesta. Yleensä suoraan tai epäsuorasti yhteydessä asiakkaisiin.
