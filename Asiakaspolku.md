@@ -2,7 +2,7 @@ Asiakas eli opiskelija saa työnsä valmiiksi ja nyt on aika arvostella se. Asia
 
 -----
 
-![](http://i.imgur.com/G76B0f2.png)
+![](http://i.imgur.com/UoK1ufv.png)
 
 -----
 [Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Tuotteen-yleisia-vaatimuksia-ja-rajoituksia)
