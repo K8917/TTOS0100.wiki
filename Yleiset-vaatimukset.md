@@ -13,7 +13,10 @@
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Ohjeistuksen antaminen | Arvostelu | Ohjaaja ja Arvostelija | 
-| REQ002 | Palvelimen ylläpito | Ylläpit | Ylläpitäjä | 
+| REQ002 | Palvelimen ylläpito | Ylläpito | Ylläpitäjä | 
 | REQ003 | Tietokanntojen ylläpito | Ylläpito | Ylläpitäjä | 
 | REQ004 | Sivuston ylläpito | Ylläpito | Ylläpitäjä | 
 | REQ005 | Muut tekniset ongelmat | Asiakaspalvelu | Ylläpito ja Ohjaaja | 
+
+-----
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Ei-toiminnalliset-vaatimukset)
