@@ -18,7 +18,7 @@ Esim. [Käyttötapaus 1](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttota
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_67eGQdqbx2kSziMhQTWFTTTExTRgTTN6.1487260265150)
+[Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_67eGQdqbx2kSziMhQTWFTTTExTRgTTN6.1487260265150)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
