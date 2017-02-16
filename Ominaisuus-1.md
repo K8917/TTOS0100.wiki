@@ -1,21 +1,15 @@
-# Ominaisuus Rekisteröityminen ja sisään kirjautuminen
+# Ominaisuus Salasanan vaihto
 
 * Ominaisuuden vastuuhenkilö: Janne Jonnela
 * Status (Ehdotus)
 
 ### Kuvaus
 
-Käyttäjällä on tarve käyttää sovellusta, mutta sovelluksen käyttöön tarvitsee tunnukset. Käyttäjä tulee sisäänkirjautumis sivulle ja rekisteröityy. Rekisteröinnin jälkeen käyttäjä voi kirjautua sisään.
+Käyttäjällä on tarve käyttää sovellusta, mutta sovelluksen käyttöön tarvitsee tunnukset. Käyttäjä tulee sisäänkirjautumis sivulle ja kirjautuu sisään. Tämän jälkeen käyttäjä voi halutessaan vaihtaa salasanan. Salasanan voi myös vaihtaa kirjautumis ruudulta, siinä tapauksessa, kun salasana on unohtunut.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Esim. [Käyttötapaus 1](https://github.com/K8917/TTOS0100/wiki/Kayttotapaus-1)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
+Esim. [Käyttötapaus 1](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
