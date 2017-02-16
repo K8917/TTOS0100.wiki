@@ -9,11 +9,11 @@
 
 ## Johdatus
 
-Vaatimusmäärittely opinnäytetöiden arvostelu palvelulle.
+Vaatimusmäärittely opinnäytetöiden tarkistus palvelulle.
 
 ### Palvelukuvaus
 
-Palvelu on tarkoitettu opiskelijoiden opinnäytetöiden tarkastamiseen. Opiskelija itse palauttaa työn, palvelu tarkistaa sen ja ohjaaja antaa palutetta opiskelijalle.
+Palvelu on tarkoitettu opiskelijoiden opinnäytetöiden tarkastamiseen. Opiskelija itse palauttaa työn, palvelu tarkistaa sen ja ohjaaja antaa palutetta opiskelijalle. Jos työ on hyväksytty Opiskelija valmistuu.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -23,19 +23,11 @@ Karo Saharinen
 
 Sami Kauhala
 
-
-
-
 ## Palvelu MockUp-prototyyppi
-
-
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
-
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
