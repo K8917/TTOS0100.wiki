@@ -15,3 +15,5 @@
 * [Yleiset käyttötapauskuvat](https://github.com/K8917/TTOS0100/wiki/Yleiset-kayttotapauskuvat)
   * [Yleinen käyttötapaus1](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus1)
   * [Yleinen käyttötapaus2](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus2)
+* [Ominaisuudet](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
+  * [Ominaisuus 1](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
