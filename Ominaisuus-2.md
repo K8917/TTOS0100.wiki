@@ -41,5 +41,5 @@ Esim. Käyttäjä haluaa käyttää sovellusta -> Käyttäjä rekisteröityy pal
 |:----:|:----:|
 | Hyväksytty/ Hylätty | - |
 
-
-
+-----
+[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
