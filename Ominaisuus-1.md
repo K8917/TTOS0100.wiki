@@ -42,3 +42,6 @@ Esim. [Käyttötapaus 1](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttota
 | Status | |
 |:----:|:----:|
 | Hyväksytty/ Hylätty | - |
+
+-----
+[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-2)
