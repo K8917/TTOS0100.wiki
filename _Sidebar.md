@@ -18,3 +18,4 @@
 * [Ominaisuudet](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
   * [Ominaisuus 1](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
   * [Ominaisuus 2](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-2)
+  * [Ominaisuus 2](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
