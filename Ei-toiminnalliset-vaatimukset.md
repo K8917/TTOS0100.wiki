@@ -30,4 +30,4 @@
 | REQ00x | Sivuston helppokäyttöisyys | Käytettävyys | Kehittäjä |
 
 -----
-[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapauskuva)
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Yleiset-kayttotapauskuvat)
