@@ -1,6 +1,5 @@
 # Vaatimusmäärittely
 
-* [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -22,10 +21,6 @@ Karo Saharinen
 ### Vaatimusmäärittelyn toimittaja
 
 Sami Kauhala
-
-## Palvelu MockUp-prototyyppi
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
