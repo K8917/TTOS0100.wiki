@@ -1,10 +1,26 @@
 # Vaatimusmäärittely
 
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Asiakastarina](https://github.com/K8917/TTOS0100/wiki/Asiakastarina)
+  * [Asiakas 1](https://github.com/K8917/TTOS0100/wiki/Asiakas-1)
+  * [Asiakas 2](https://github.com/K8917/TTOS0100/wiki/Asiakas-2)
+  * [Asiakas 3](https://github.com/K8917/TTOS0100/wiki/Asiakas-3)
+  * [Asiakas 4](https://github.com/K8917/TTOS0100/wiki/Asiakas-4)
+  * [Asiakas 5](https://github.com/K8917/TTOS0100/wiki/Asiakas-5)
+* [Sidosryhmäkuva](https://github.com/K8917/TTOS0100/wiki/Sidosryhmakuva)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/K8917/TTOS0100/wiki/Sidosryhmat-ja-profiilikuvaukset)
+* [Asiakaspolku](https://github.com/K8917/TTOS0100/wiki/Asiakaspolku)
+* [Touchpoint asiakkaalle](https://github.com/K8917/TTOS0100/wiki/Touchpoint)
+* [Tuotteen vaatimuksia ja rajoituksia ](Yleiset-vaatimukset)
+  * [Yleiset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Yleiset-vaatimukset)
+  * [Ei-toiminnalliset vaatimukset](https://github.com/K8917/TTOS0100/wiki/Ei-toiminnalliset-vaatimukset)
+* [Yleiset käyttötapauskuvat](https://github.com/K8917/TTOS0100/wiki/Yleiset-kayttotapauskuvat)
+  * [Yleinen käyttötapaus1](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus1)
+  * [Yleinen käyttötapaus2](https://github.com/K8917/TTOS0100/wiki/Yleinen-kayttotapaus2)
+* [Ominaisuudet](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
+  * [Ominaisuus 1](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
+  * [Ominaisuus 2](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-2)
+  * [Ominaisuus 3](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
+* [Prototyyppi](https://github.com/K8917/TTOS0100/wiki/Prototyyppi)
 
 ## Johdatus
 
