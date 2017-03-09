@@ -1,5 +1,21 @@
 # Vaatimusmäärittely
 
+## Johdatus
+
+Vaatimusmäärittely opinnäytetöiden tarkistus palvelulle.
+
+### Palvelukuvaus
+
+Palvelu on tarkoitettu opiskelijoiden opinnäytetöiden tarkastamiseen. Opiskelija itse palauttaa työn, palvelu tarkistaa sen ja ohjaaja antaa palutetta opiskelijalle. Jos työ on hyväksytty Opiskelija valmistuu.
+
+### Vaatimusmäärittelytyön tilaaja
+
+Karo Saharinen
+
+### Vaatimusmäärittelyn toimittaja
+
+Sami Kauhala
+
 * [Asiakastarina](https://github.com/K8917/TTOS0100/wiki/Asiakastarina)
   * [Asiakas 1](https://github.com/K8917/TTOS0100/wiki/Asiakas-1)
   * [Asiakas 2](https://github.com/K8917/TTOS0100/wiki/Asiakas-2)
@@ -21,22 +37,6 @@
   * [Ominaisuus 2](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-2)
   * [Ominaisuus 3](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
 * [Prototyyppi](https://github.com/K8917/TTOS0100/wiki/Prototyyppi)
-
-## Johdatus
-
-Vaatimusmäärittely opinnäytetöiden tarkistus palvelulle.
-
-### Palvelukuvaus
-
-Palvelu on tarkoitettu opiskelijoiden opinnäytetöiden tarkastamiseen. Opiskelija itse palauttaa työn, palvelu tarkistaa sen ja ohjaaja antaa palutetta opiskelijalle. Jos työ on hyväksytty Opiskelija valmistuu.
-
-### Vaatimusmäärittelytyön tilaaja
-
-Karo Saharinen
-
-### Vaatimusmäärittelyn toimittaja
-
-Sami Kauhala
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
