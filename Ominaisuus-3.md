@@ -42,4 +42,4 @@ Käyttäjä on kirjautunut sisään. Käyttäjä haluaa tarkistuttaa työnsä, j
 | Hyväksytty/ Hylätty | - |
 
 -----
-[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki)
+[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/Prototyyppi)
