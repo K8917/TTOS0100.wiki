@@ -23,4 +23,4 @@
 
 ----
 
-[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Ominaisuus1)
+[Seuraava sivu](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-1)
