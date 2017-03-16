@@ -37,23 +37,7 @@ Sami Kauhala
   * [Ominaisuus 2](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-2)
   * [Ominaisuus 3](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
 * [Prototyyppi](https://github.com/K8917/TTOS0100/wiki/Prototyyppi)
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
+* [Palvelun Arkkitehtuuri](https://github.com/K8917/TTOS0100/wiki/Palvelun-Arkkitehtuuri)
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
