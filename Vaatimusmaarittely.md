@@ -37,6 +37,7 @@ Sami Kauhala
   * [Ominaisuus 2](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-2)
   * [Ominaisuus 3](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
 * [Prototyyppi](https://github.com/K8917/TTOS0100/wiki/Prototyyppi)
+* [Julkaisun Suunnitelma](https://github.com/K8917/TTOS0100/wiki/Julkaisun-Suunnitelma)
 * [Palvelun Arkkitehtuuri](https://github.com/K8917/TTOS0100/wiki/Palvelun-Arkkitehtuuri)
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
