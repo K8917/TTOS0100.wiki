@@ -40,25 +40,6 @@ Sami Kauhala
 * [Julkaisun Suunnitelma](https://github.com/K8917/TTOS0100/wiki/Julkaisun-Suunnitelma)
 * [Palvelun Arkkitehtuuri](https://github.com/K8917/TTOS0100/wiki/Palvelun-Arkkitehtuuri)
 
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
