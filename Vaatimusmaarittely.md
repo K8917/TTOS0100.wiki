@@ -43,5 +43,8 @@ Sami Kauhala
 * [Testauksen vaatimukset](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
   * [Testitapaus 1](https://github.com/K8917/TTOS0100/wiki/Testitapaus-1)
   * [Testitapaus 2](https://github.com/K8917/TTOS0100/wiki/Testitapaus-2)
+  * [Testitapaus 3](https://github.com/K8917/TTOS0100/wiki/Testitapaus-3)
+  * [Testitapaus 4](https://github.com/K8917/TTOS0100/wiki/Testitapaus-4)
+  * [Testitapaus 5](https://github.com/K8917/TTOS0100/wiki/Testitapaus-5)
 * [Tunnistetut riskit ja testikohteet](https://github.com/K8917/TTOS0100/wiki/Riskit-ja-testit)
 * [Lähteet](https://github.com/K8917/TTOS0100/wiki/Lahteet)
