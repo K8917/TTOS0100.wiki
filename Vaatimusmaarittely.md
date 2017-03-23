@@ -40,6 +40,8 @@ Sami Kauhala
 * [Julkaisun Suunnitelma](https://github.com/K8917/TTOS0100/wiki/Julkaisun-Suunnitelma)
 * [Palvelun Arkkitehtuuri](https://github.com/K8917/TTOS0100/wiki/Palvelun-Arkkitehtuuri)
 * [Arkkitehtuuriin liittyvät vaatimukset](https://github.com/K8917/TTOS0100/wiki/Arkkitehtuuriin-liityvat-vaatimukset)
+* [Testauksen vaatimukset](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
+  * [Testitapaus 1](https://github.com/K8917/TTOS0100/wiki/Testitapaus-1)
 
 # Tunnistetut riskit ja testikohteet
 
