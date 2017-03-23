@@ -25,3 +25,5 @@
 * [Julkaisun suunnitelma](https://github.com/K8917/TTOS0100/wiki/Julkaisun-Suunnitelma)
 * [Palvelun Arkkitehtuuri](https://github.com/K8917/TTOS0100/wiki/Palvelun-Arkkitehtuuri)
 * [Arkkitehtuuriin liittyvät vaatimukset](https://github.com/K8917/TTOS0100/wiki/Arkkitehtuuriin-liityvat-vaatimukset)
+* [Testauksen Vaatimukset](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
+  * [Testitapaus 1](https://github.com/K8917/TTOS0100/wiki/Testitapaus-1)
