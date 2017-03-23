@@ -42,12 +42,4 @@ Sami Kauhala
 * [Arkkitehtuuriin liittyvät vaatimukset](https://github.com/K8917/TTOS0100/wiki/Arkkitehtuuriin-liityvat-vaatimukset)
 * [Testauksen vaatimukset](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
   * [Testitapaus 1](https://github.com/K8917/TTOS0100/wiki/Testitapaus-1)
-
-### Dokumentit, standardit ja lähteet
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
+  * [Testitapaus 2]()
