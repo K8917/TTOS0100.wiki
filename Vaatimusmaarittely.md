@@ -42,4 +42,6 @@ Sami Kauhala
 * [Arkkitehtuuriin liittyvät vaatimukset](https://github.com/K8917/TTOS0100/wiki/Arkkitehtuuriin-liityvat-vaatimukset)
 * [Testauksen vaatimukset](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
   * [Testitapaus 1](https://github.com/K8917/TTOS0100/wiki/Testitapaus-1)
-  * [Testitapaus 2]()
+  * [Testitapaus 2](https://github.com/K8917/TTOS0100/wiki/Testitapaus-2)
+* [](https://github.com/K8917/TTOS0100/wiki/)
+* [Lähteet](https://github.com/K8917/TTOS0100/wiki/Lahteet)
