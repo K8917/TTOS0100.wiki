@@ -15,4 +15,4 @@ ER-kaavio
 ![](http://i.imgur.com/8E6g7hq.png)
 
 -----
-[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/)
+[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
