@@ -43,16 +43,7 @@ Sami Kauhala
 * [Testauksen vaatimukset](https://github.com/K8917/TTOS0100/wiki/Testauksen-vaatimukset)
   * [Testitapaus 1](https://github.com/K8917/TTOS0100/wiki/Testitapaus-1)
 
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
 ### Dokumentit, standardit ja lähteet
-
-
 
 *Lähteet*
 
@@ -60,7 +51,3 @@ Sami Kauhala
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
-
