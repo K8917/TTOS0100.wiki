@@ -41,20 +41,6 @@ Sami Kauhala
 * [Palvelun Arkkitehtuuri](https://github.com/K8917/TTOS0100/wiki/Palvelun-Arkkitehtuuri)
 * [Arkkitehtuuriin liittyvät vaatimukset](https://github.com/K8917/TTOS0100/wiki/Arkkitehtuuriin-liityvat-vaatimukset)
 
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
 # Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
