@@ -1,33 +1,30 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : ID0001
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Sami Kauhala
+  * Testitapauksen hyväksyjä: Mikko Mallikas
+  * Luontipvm : 23.03.2017
 
 ### Päivityshistoria
 
-* versio 1.2 - 30.03.2016 - Tarhytti - testiaskeleet-kappale muutettu taulukkomuotoon & esimerkkejä lisätty
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* Versio 1.0 - 21.3.2017 - Mikko - Testitapaus hyväksytty
+* Versio 0.9 - 20.3.2017 - Sami - Testitapaus tehty
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
-
-esim 2: Testataan kosteushälytyksen toiminta
+1: Tarkista, että rekisteröinnin yhteydessä ei voi antaa huonoja merkkejä tai puutteellisia kenttiä.
+2: Tarkista, että rekisteröinnin vahvistusviesti lähetetään.
+3: Testaa, että viestin linkki lähetetään 5 minuutin sisällä tunnusten luonnista.
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
+1: Tarkistaa, että järjestelmään voi rekisteröityä vain oikealla sähköpostilla.
+2: Tarkistaa, että järjestelmä on tarpeeksi nopea ja varmistusviesti lähetetään oikein.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: []()    
+  * Käyttötapaus: []()
+  * Ominaisuus: []()
 
 ### Alkutilanne (Pre-state): 
 
