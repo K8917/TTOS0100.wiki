@@ -84,4 +84,4 @@ PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn nu
 FAIL: hälytystä ei lähetetty
 
 -----
-[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/)
+[Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/Riskit-ja-testit)
