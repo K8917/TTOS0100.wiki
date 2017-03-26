@@ -48,7 +48,7 @@
 
 1: Kirjautumiset onnistui
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos (Pass/Fail Criteria):
 
 PASS Järjestelmä lähetti varmistusviestin alle 5 minuutissa.
 
