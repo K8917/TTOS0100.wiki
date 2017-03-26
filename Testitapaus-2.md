@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : ID0002
 
   * Testitapauksen suunnittelija: Sami
   * Testitapauksen hyväksyjä: Matti
@@ -11,73 +11,44 @@
 
 ### Testin kuvaus
 
-
+* Tiedoston palautuksen toimivuus ja käytetttävyys.
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
+* Tarkistaa, että järjestelmä voi vastaanottaa tiedostoja oikeassa muodossa ja tehdä tarvittavat toimenpiteet jatkoksi.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [GENREQ003](https://github.com/K8917/TTOS0100/wiki/Yleiset-vaatimukset)
+  * Ominaisuus: [Ominaisuus 3](https://github.com/K8917/TTOS0100/wiki/Ominaisuus-3)
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+* Järjestelmä on päällä, asiakas/opiskelija on kirjautunut järjestelmään ja haluaa palauttaa tiedoston.
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+* Toista seuraavat askeleet useilla eri kokoisilla tiedostoilla.
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
-
-esim 2:
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
-
+| 1. Palauta tiedosto | Järjestelmä kuittaa palautuksen |
+| 2. Pyydä raportti | Järjestelmä lähettää raportin palautuksesta ohjaajalle ja arvostelijalle |
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * Huomioi: Tiedosto on korruptoitunut
+ * Huomioi: Tiedosto on väärässä muodossa
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
- - Jokainen kirjaantuminen onnistui
-
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
+ - Palautus onnistui ja järjestelmä lähetti raportin eteenpäin.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
+PASS Järjestelmä tunnisti tiedoston oikeaksi ja lähetti tiedon palautuksesta oikealle vastaanottajalle.
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
+FAIL Järjestelmä hyväksyi väärän- tai korruptoituneen tiedoston tai ei lähettänyt mitään viestiä.
 
 -----
 [Seuraava Sivu](https://github.com/K8917/TTOS0100/wiki/Testitapaus-3)
