@@ -55,7 +55,7 @@
 
 * Salasanoje vaihto onnistui
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos (Pass/Fail Criteria):
 
 1:
 
