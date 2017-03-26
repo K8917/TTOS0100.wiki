@@ -45,7 +45,7 @@
 
 * Kaikki onnistui
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos (Pass/Fail Criteria):
 
 PASS Kaikki toimi niin kuin piti
 
