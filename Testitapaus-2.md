@@ -1,19 +1,17 @@
 ### Testitapaus ID  : TCID1234
 
   * Testitapauksen suunnittelija: Sami
-  * Testitapauksen hyväksyjä: Sami
+  * Testitapauksen hyväksyjä: Matti
   * Luontipvm : 26.3.2017
 
 ### Päivityshistoria
 
-* versio 1.0 - 26.3.2017 - Sami - Testitapaus hyväksytty
+* versio 1.0 - 26.3.2017 - Matti - Testitapaus hyväksytty
 * versio 0.9 - 24.3.2017 - Sami - Testitapaus luotu
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
 
-esim 2: Testataan kosteushälytyksen toiminta
 
 ### Testin tavoite
 
