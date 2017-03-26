@@ -44,7 +44,7 @@
 
  - Palautus onnistui ja järjestelmä lähetti raportin eteenpäin.
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos (Pass/Fail Criteria):
 
 PASS Järjestelmä tunnisti tiedoston oikeaksi ja lähetti tiedon palautuksesta oikealle vastaanottajalle.
 
